@@ -26,7 +26,7 @@ describe.skipIf(!built)("index.html contract", () => {
     for (const k of ["power", "trains", "bots", "threats", "rockets", "research"])
       expect(doc.querySelector(`[data-prod] [data-stat=${k}]`), k).not.toBeNull();
   });
-  it("lists the seven live projects in order with the spec's link order", () => {
+  it("lists the eight live projects in order with the spec's link order", () => {
     const names = [...doc.querySelectorAll(".project-name")].map((e) => e.textContent);
     expect(names).toEqual([
       "factory",
@@ -35,6 +35,7 @@ describe.skipIf(!built)("index.html contract", () => {
       "journalscope.akl.run",
       "enchilada.dev",
       "dune.akl.run",
+      "casual.systems",
       "loghry.org",
     ]);
     const links = [...doc.querySelectorAll("#hub-window a")].map((a) => a.getAttribute("href"));
@@ -47,6 +48,7 @@ describe.skipIf(!built)("index.html contract", () => {
       "https://journalscope.akl.run/",
       "https://enchilada.dev/",
       "https://dune.akl.run/",
+      "https://casual.systems/",
       "https://loghry.org/",
     ]);
   });

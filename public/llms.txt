@@ -10,6 +10,7 @@ Projects by Adam Loghry, running on top of a small factory: a busy pixel-art fac
 - [journalscope.akl.run](https://journalscope.akl.run/): Small binary to make journalctl output more useful.
 - [enchilada.dev](https://enchilada.dev/): I have been trying to make an end-to-end agentic software factory, with varying degrees of success.
 - [dune.akl.run](https://dune.akl.run/): The in-universe history of Frank Herbert's Dune, told in pixel art.
+- [casual.systems](https://casual.systems/): *meow*
 - [loghry.org](https://loghry.org/): Small landing page which shows typical Seattle.
 
 ## The factory

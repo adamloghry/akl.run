@@ -9,6 +9,7 @@ const ORDER = [
   "https://journalscope.akl.run/",
   "https://enchilada.dev/",
   "https://dune.akl.run/",
+  "https://casual.systems/",
   "https://loghry.org/",
 ];
 
