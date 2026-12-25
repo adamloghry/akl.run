@@ -22,6 +22,7 @@ export async function run(browser) {
     "https://journalscope.akl.run/",
     "https://enchilada.dev/",
     "https://dune.akl.run/",
+    "https://casual.systems/",
     "https://loghry.org/",
   ];
   const got = [...new Set(links)].sort();

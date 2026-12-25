@@ -146,7 +146,8 @@
                   # spawn, launch timing - whose call order is stable under pinned
                   # clocks (the seasonal rain is a pure function of Date, so the
                   # Date pin fixes it too). A pin stylesheet freezes CSS animation
-                  # (the rise-in) and transitions. Everything is injected into the
+                  # (the rise-in) and transitions, and tightens the rows so that all
+                  # eight fit in 630px. Everything is injected into the
                   # throwaway copy served here, never into the shipped page (inline
                   # script/style would break the CSP). The script goes in at the very
                   # start of <head> so it runs before boot.js and the engine module.
@@ -167,7 +168,7 @@
                     var lcg = 0x2545f491;
                     Math.random = function () { lcg = (Math.imul(lcg, 1664525) + 1013904223) >>> 0; return lcg / 4294967296; };
                     var st = document.createElement('style');
-                    st.textContent = '*,*::before,*::after{animation:none!important;transition:none!important}';
+                    st.textContent = '*,*::before,*::after{animation:none!important;transition:none!important}.project-row{padding-block:7px!important}';
                     document.head.appendChild(st);
                   })();
                   </script>
