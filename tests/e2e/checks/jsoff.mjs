@@ -15,15 +15,16 @@ export async function run(browser) {
   );
   const want = [
     "https://akl.dev/",
+    "https://16384.dev/",
+    "https://casual.systems/",
+    "https://dune.akl.run/",
+    "https://enchilada.dev/",
     "#factory",
     "https://factorio.com/",
-    "https://16384.dev/",
-    "https://rfc.akl.run/",
     "https://journalscope.akl.run/",
-    "https://enchilada.dev/",
-    "https://dune.akl.run/",
-    "https://casual.systems/",
     "https://loghry.org/",
+    "https://rfc.akl.run/",
+    "https://sports.akl.run/",
   ];
   const got = [...new Set(links)].sort();
   if (JSON.stringify(got) !== JSON.stringify([...want].sort()))

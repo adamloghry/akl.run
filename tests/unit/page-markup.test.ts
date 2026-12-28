@@ -26,30 +26,32 @@ describe.skipIf(!built)("index.html contract", () => {
     for (const k of ["power", "trains", "bots", "threats", "rockets", "research"])
       expect(doc.querySelector(`[data-prod] [data-stat=${k}]`), k).not.toBeNull();
   });
-  it("lists the eight live projects in order with the spec's link order", () => {
+  it("lists the nine live projects alphabetically, links in the same order", () => {
     const names = [...doc.querySelectorAll(".project-name")].map((e) => e.textContent);
     expect(names).toEqual([
-      "factory",
       "16384.dev",
-      "rfc.akl.run",
-      "journalscope.akl.run",
-      "enchilada.dev",
-      "dune.akl.run",
       "casual.systems",
+      "dune.akl.run",
+      "enchilada.dev",
+      "factory",
+      "journalscope.akl.run",
       "loghry.org",
+      "rfc.akl.run",
+      "sports.akl.run",
     ]);
     const links = [...doc.querySelectorAll("#hub-window a")].map((a) => a.getAttribute("href"));
     expect(links).toEqual([
       "https://akl.dev/",
+      "https://16384.dev/",
+      "https://casual.systems/",
+      "https://dune.akl.run/",
+      "https://enchilada.dev/",
       "#factory",
       "https://factorio.com/",
-      "https://16384.dev/",
-      "https://rfc.akl.run/",
       "https://journalscope.akl.run/",
-      "https://enchilada.dev/",
-      "https://dune.akl.run/",
-      "https://casual.systems/",
       "https://loghry.org/",
+      "https://rfc.akl.run/",
+      "https://sports.akl.run/",
     ]);
   });
   it("readout controls the hub", () => {
