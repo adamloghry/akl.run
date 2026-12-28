@@ -13,8 +13,9 @@ or extend it); the build plan is in `docs/superpowers/plans/`.
 ## Layout
 
 - `src/pages/index.astro` — the page: markup + head only. The hub (`.hub`,
-  `#hub-window`, `data-windows`) sits inside `<main id="windows">`; eight
-  project rows ship, three more are commented out until their routes exist.
+  `#hub-window`, `data-windows`) sits inside `<main id="windows">`; nine
+  project rows ship in alphabetical order, three more are commented out until
+  their routes exist.
   `<html class="factory">` is the single state carrier (see "Page states").
   No inline `<script>` and no inline `style=` / `<style>` — see CSP below.
   Void elements are written without a trailing slash, as Astro emits them.
@@ -271,8 +272,8 @@ with the hub's own transition and gets `inert` (focus inside it moves to the
 readout). `s` from hub mode goes straight to factory + superminimized; `s`
 again brings the journal back; leaving factory mode clears it. Touch has no
 `s` (no keyboard), like reroll.
-The first row's whole surface is one stretched `<a>`; the word *Factorio*
-in it is a second, raised `<a>`. JS-off: the eight project links work and the
+The factory row's whole surface is one stretched `<a>`; the word *Factorio*
+in it is a second, raised `<a>`. JS-off: the nine project links work and the
 readout, hint and journal stay hidden. The first frame on a `factory.*` host is
 already factory mode.
 
@@ -573,7 +574,7 @@ the deployed Worker still contains only the static build.
   constants; `Date` → 12:00 PDT (full daylight, log stamps, the seasonal rain
   window); `Math.random` → a seeded LCG; plus a stylesheet that disables CSS
   animation/transition so the rise-in can't depend on timing, and tightens the
-  row padding (11px to 7px) so all eight rows fit in 630px. None of this is
+  row padding (11px to 3px) so all nine rows fit in 630px. None of this is
   ever injected into the shipped page (inline script/style would break the
   CSP). It also forces desktop hover/pointer types via `--blink-settings`.
   Default seed `0xa85b492a`, hub state, day. Output is **byte-reproducible**:
@@ -617,7 +618,7 @@ the deployed Worker still contains only the static build.
 
 ## Adding a project row / a district / an event
 
-- **Project row:** `src/pages/index.astro` (the `<li>`; icon inline, `&amp;`), `public/llms.txt`,
+- **Project row:** `src/pages/index.astro` (the `<li>`, in its alphabetical place; icon inline, `&amp;`), `public/llms.txt`,
   `tests/unit/page-markup.test.ts` (row count/links), `tests/e2e/checks/{a11y,jsoff,layout}.mjs` (row
   counts, description wrapping), then rebuild and regenerate `golden/` and `public/images/og.png`.
 - **District kind:** the union in `core/types.ts`, a recipe in `world/recipes/<kind>.ts` registered in

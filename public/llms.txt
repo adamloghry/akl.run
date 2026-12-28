@@ -4,14 +4,15 @@ Projects by Adam Loghry, running on top of a small factory: a busy pixel-art fac
 
 ## Projects
 
-- [factory](https://akl.run/#factory): A busy factory in a web page, inspired by Factorio (https://factorio.com/).
 - [16384.dev](https://16384.dev/): Source code behind various projects, including this website and others.
-- [rfc.akl.run](https://rfc.akl.run/): RFCs are cool, more engineers should read them. This is ~all of them, with ISO Plain Language variants.
-- [journalscope.akl.run](https://journalscope.akl.run/): Small binary to make journalctl output more useful.
-- [enchilada.dev](https://enchilada.dev/): I have been trying to make an end-to-end agentic software factory, with varying degrees of success.
-- [dune.akl.run](https://dune.akl.run/): The in-universe history of Frank Herbert's Dune, told in pixel art.
 - [casual.systems](https://casual.systems/): *meow*
+- [dune.akl.run](https://dune.akl.run/): The in-universe history of Frank Herbert's Dune, told in pixel art.
+- [enchilada.dev](https://enchilada.dev/): I have been trying to make an end-to-end agentic software factory, with varying degrees of success.
+- [factory](https://akl.run/#factory): A busy factory in a web page, inspired by Factorio (https://factorio.com/).
+- [journalscope.akl.run](https://journalscope.akl.run/): Small binary to make journalctl output more useful.
 - [loghry.org](https://loghry.org/): Small landing page which shows typical Seattle.
+- [rfc.akl.run](https://rfc.akl.run/): RFCs are cool, more engineers should read them. This is ~all of them, with ISO Plain Language variants.
+- [sports.akl.run](https://sports.akl.run/): How Seattle's major teams are doing, with a spot saved for the Sonics.
 
 ## The factory
 

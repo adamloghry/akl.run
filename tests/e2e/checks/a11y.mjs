@@ -2,15 +2,16 @@ import { open } from "../lib.mjs";
 
 const ORDER = [
   "https://akl.dev/",
+  "https://16384.dev/",
+  "https://casual.systems/",
+  "https://dune.akl.run/",
+  "https://enchilada.dev/",
   "#factory",
   "https://factorio.com/",
-  "https://16384.dev/",
-  "https://rfc.akl.run/",
   "https://journalscope.akl.run/",
-  "https://enchilada.dev/",
-  "https://dune.akl.run/",
-  "https://casual.systems/",
   "https://loghry.org/",
+  "https://rfc.akl.run/",
+  "https://sports.akl.run/",
 ];
 
 const describe = () => {
